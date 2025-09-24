@@ -1,7 +1,10 @@
-import React from "react";
+import { useState } from "react";
 
-const TableRow = ({ item }) => {
+const TableRow = ({ item, handleAddToFav }) => {
   const { title, currentBidPrice, timeLeft, image } = item;
+
+  const [fav, setFav] = useState(false);
+
   return (
     <tr>
       <td className="flex gap-5 items-center">
@@ -11,13 +14,21 @@ const TableRow = ({ item }) => {
       <td>{currentBidPrice}$</td>
       <td>{timeLeft}</td>
       <td>
-        <button className="btn btn-circle">
+        <button
+          //className="btn btn-circle disabled:!cursor-not-allowed"
+          className="p-3 rounded-full cursor-pointer disabled:cursor-not-allowed"
+          disabled={fav}
+          onClick={() => {
+            setFav(true);
+            handleAddToFav(item);
+          }}
+        >
           <svg
             xmlns="http://www.w3.org/2000/svg"
-            fill="none"
+            fill={fav ? "red" : "currentColor"}
+            fontSize={20}
             viewBox="0 0 24 24"
             strokeWidth="2.5"
-            stroke="currentColor"
             className="size-[1.2em]"
           >
             <path

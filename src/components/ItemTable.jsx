@@ -1,7 +1,7 @@
 import { use } from "react";
 import TableRow from "./TableRow";
 
-const ItemTable = ({ dataPromise }) => {
+const ItemTable = ({ dataPromise, handleAddToFav }) => {
   const data = use(dataPromise);
 
   return (
@@ -20,7 +20,11 @@ const ItemTable = ({ dataPromise }) => {
           <tbody>
             {/* row 1 */}
             {data.map((item) => (
-              <TableRow key={item.id} item={item}></TableRow>
+              <TableRow
+                handleAddToFav={handleAddToFav}
+                key={item.id}
+                item={item}
+              ></TableRow>
             ))}
           </tbody>
         </table>
