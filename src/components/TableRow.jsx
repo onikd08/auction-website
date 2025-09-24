@@ -1,9 +1,6 @@
-import { useState } from "react";
-
-const TableRow = ({ item, handleAddToFav }) => {
+const TableRow = ({ item, handleAddToFav, favorites }) => {
   const { title, currentBidPrice, timeLeft, image } = item;
-
-  const [fav, setFav] = useState(false);
+  const fav = favorites.find((product) => product.id === item.id);
 
   return (
     <tr>
@@ -15,11 +12,9 @@ const TableRow = ({ item, handleAddToFav }) => {
       <td>{timeLeft}</td>
       <td>
         <button
-          //className="btn btn-circle disabled:!cursor-not-allowed"
           className="p-3 rounded-full cursor-pointer disabled:cursor-not-allowed"
           disabled={fav}
           onClick={() => {
-            setFav(true);
             handleAddToFav(item);
           }}
         >

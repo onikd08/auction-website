@@ -1,10 +1,8 @@
-import React from "react";
-
 const FavItem = ({ item, removeFromFav }) => {
   const { title, currentBidPrice, bidsCount, image } = item;
 
   return (
-    <div className="flex items-center gap-5 my-5">
+    <div className="flex items-center gap-5 my-5 pb-5 border-b-1">
       <div className="w-[30%]">
         <img src={image} alt={title} />
       </div>

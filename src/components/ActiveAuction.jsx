@@ -19,9 +19,9 @@ const ActiveAuction = () => {
   };
 
   return (
-    <div>
-      <h1 className="text-3xl">Active Auctions</h1>
-      <h3 className="text-lg">Discover and bid on extraordinary items</h3>
+    <div className="p-10">
+      <h1 className="text-3xl my-5">Active Auctions</h1>
+      <h3 className="text-lg mb-5">Discover and bid on extraordinary items</h3>
       <div className="flex gap-20">
         <Suspense
           fallback={
@@ -29,6 +29,7 @@ const ActiveAuction = () => {
           }
         >
           <ItemTable
+            favorites={favorites}
             dataPromise={dataPromise}
             handleAddToFav={handleAddToFav}
           ></ItemTable>

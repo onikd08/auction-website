@@ -1,7 +1,7 @@
 import { use } from "react";
 import TableRow from "./TableRow";
 
-const ItemTable = ({ dataPromise, handleAddToFav }) => {
+const ItemTable = ({ dataPromise, handleAddToFav, favorites }) => {
   const data = use(dataPromise);
 
   return (
@@ -24,6 +24,7 @@ const ItemTable = ({ dataPromise, handleAddToFav }) => {
                 handleAddToFav={handleAddToFav}
                 key={item.id}
                 item={item}
+                favorites={favorites}
               ></TableRow>
             ))}
           </tbody>
