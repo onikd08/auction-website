@@ -2,7 +2,7 @@ import BidsAmount from "./BidsAmount";
 import FavItem from "./FavItem";
 import NoFav from "./NoFav";
 
-const Favorite = ({ favorites, amount }) => {
+const Favorite = ({ favorites, amount, removeFromFav }) => {
   return (
     <div className="w-[30%]">
       <div className="overflow-x-auto rounded-box border border-base-content/5 bg-base-100">
@@ -19,7 +19,13 @@ const Favorite = ({ favorites, amount }) => {
         </table>
       </div>
       {favorites.length > 0 ? (
-        favorites.map((item) => <FavItem key={item.id} item={item}></FavItem>)
+        favorites.map((item) => (
+          <FavItem
+            key={item.id}
+            item={item}
+            removeFromFav={removeFromFav}
+          ></FavItem>
+        ))
       ) : (
         <NoFav></NoFav>
       )}

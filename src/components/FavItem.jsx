@@ -1,6 +1,6 @@
 import React from "react";
 
-const FavItem = ({ item }) => {
+const FavItem = ({ item, removeFromFav }) => {
   const { title, currentBidPrice, bidsCount, image } = item;
 
   return (
@@ -16,7 +16,9 @@ const FavItem = ({ item }) => {
       </div>
 
       <div className="w-[10%]">
-        <button className="btn">X</button>
+        <button onClick={() => removeFromFav(item)} className="btn">
+          X
+        </button>
       </div>
     </div>
   );

@@ -13,6 +13,11 @@ const ActiveAuction = () => {
     setAmount((prev) => prev + item.currentBidPrice);
   };
 
+  const removeFromFav = (item) => {
+    setFavorites(favorites.filter((i) => i.id != item.id));
+    setAmount((prev) => prev - item.currentBidPrice);
+  };
+
   return (
     <div>
       <h1 className="text-3xl">Active Auctions</h1>
@@ -28,7 +33,11 @@ const ActiveAuction = () => {
             handleAddToFav={handleAddToFav}
           ></ItemTable>
         </Suspense>
-        <Favorite favorites={favorites} amount={amount} />
+        <Favorite
+          favorites={favorites}
+          amount={amount}
+          removeFromFav={removeFromFav}
+        />
       </div>
     </div>
   );
