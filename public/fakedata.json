@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Pocket Watch",
+    "description": "An antique 19th-century silver pocket watch in working condition.",
+    "currentBidPrice": 120.5,
+    "timeLeft": "2h 15m",
+    "bidsCount": 8,
+    "image": "https://i.postimg.cc/Lsg5NSWh/Bid4-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Gaming Laptop",
+    "description": "High-performance gaming laptop with RTX 4070 GPU and 16GB RAM.",
+    "currentBidPrice": 950.0,
+    "timeLeft": "5h 30m",
+    "bidsCount": 15,
+    "image": "https://i.postimg.cc/dVxD234z/Bid3-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Electric Guitar",
+    "description": "Lightweight electric guitar with m and apmlifier.",
+    "currentBidPrice": 320.0,
+    "timeLeft": "1d 4h",
+    "bidsCount": 10,
+    "image": "https://i.postimg.cc/W3R3yKR8/Bid2-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Camera",
+    "description": "Latest flagship camera with 256GB storage and 5G connectivity.",
+    "currentBidPrice": 600.0,
+    "timeLeft": "3h 42m",
+    "bidsCount": 20,
+    "image": "https://i.postimg.cc/JznGHZcN/Bid1-min.png"
+  },
+  {
+    "id": 5,
+    "title": "Acoustic Guitar",
+    "description": "Handcrafted acoustic guitar with spruce top and mahogany body.",
+    "currentBidPrice": 210.0,
+    "timeLeft": "12h 10m",
+    "bidsCount": 6,
+    "image": "https://i.postimg.cc/W3R3yKR8/Bid2-min.png"
+  },
+  {
+    "id": 6,
+    "title": " Wooden Chair",
+    "description": "Luxury wooden chair from a top furniture brand, barely used.",
+    "currentBidPrice": 740.0,
+    "timeLeft": "2d 3h",
+    "bidsCount": 13,
+    "image": "https://i.postimg.cc/SsWsbrkh/Bid5-min.png"
+  },
+  {
+    "id": 7,
+    "title": "Rolex watch",
+    "description": "Used but looks like brand new silver rolex watch in working condition.",
+    "currentBidPrice": 480.0,
+    "timeLeft": "7h 5m",
+    "bidsCount": 18,
+    "image": "https://i.postimg.cc/Lsg5NSWh/Bid4-min.png"
+  }
+]
