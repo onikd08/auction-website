@@ -6,9 +6,11 @@ const dataPromise = fetch("./fakedata.json").then((res) => res.json());
 
 const ActiveAuction = () => {
   const [favorites, setFavorites] = useState([]);
+  const [amount, setAmount] = useState(0);
 
   const handleAddToFav = (item) => {
     setFavorites((prev) => [...prev, item]);
+    setAmount((prev) => prev + item.currentBidPrice);
   };
 
   return (
@@ -26,7 +28,7 @@ const ActiveAuction = () => {
             handleAddToFav={handleAddToFav}
           ></ItemTable>
         </Suspense>
-        <Favorite favorites={favorites} />
+        <Favorite favorites={favorites} amount={amount} />
       </div>
     </div>
   );
